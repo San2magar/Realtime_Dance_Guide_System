@@ -30,10 +30,10 @@ The system processes video input, extracts pose keypoints, analyzes motion using
   <img src="assets/Practice_Mode.png" width="500"/>
 </p>
 
-- Guided step-by-step dance learning  
-- Side-by-side comparison  
-- Slow motion support  
-- Real-time pose tracking  
+- Guided step-by-step dance learning
+- Side-by-side comparison
+- Slow motion support
+- Real-time pose tracking
 
 ---
 
@@ -43,9 +43,9 @@ The system processes video input, extracts pose keypoints, analyzes motion using
   <img src="assets/Test_Mode.png" width="500"/>
 </p>
 
-- Full performance recording or upload  
-- Automated scoring  
-- Detailed feedback generation  
+- Full performance recording or upload
+- Automated scoring
+- Detailed feedback generation
 
 ---
 
@@ -55,8 +55,8 @@ The system processes video input, extracts pose keypoints, analyzes motion using
   <img src="assets/Live_Overlay.png" width="500"/>
 </p>
 
-- Real-time skeleton tracking  
-- Visual correction guidance  
+- Real-time skeleton tracking
+- Visual correction guidance
 
 ---
 
@@ -126,9 +126,9 @@ Based on COCO-17 keypoint structure:
 
 The system uses a Large Language Model to convert numerical evaluation metrics into human-readable feedback.
 
-- Explains mistakes clearly  
-- Suggests improvements  
-- Provides overall performance summary  
+- Explains mistakes clearly
+- Suggests improvements
+- Provides overall performance summary
 
 ---
 
@@ -142,87 +142,98 @@ The system uses a Large Language Model to convert numerical evaluation metrics i
 
 ## How It Works
 
-1. User inputs video via webcam or upload  
-2. Frames are extracted and processed  
-3. Pose keypoints are detected using MediaPipe  
-4. Keypoints are normalized  
+1. User inputs video via webcam or upload
+2. Frames are extracted and processed
+3. Pose keypoints are detected using MediaPipe
+4. Keypoints are normalized
 5. Motion comparison is performed using:
-   - Dynamic Time Warping (DTW)  
-   - ST-GCN  
-6. Metrics are generated  
-7. LLM interprets results  
-8. Feedback and scores are displayed  
+   - Dynamic Time Warping (DTW)
+   - ST-GCN
+6. Metrics are generated
+7. LLM interprets results
+8. Feedback and scores are displayed
 
 ---
 
 ## Tech Stack
 
 **Frontend**
-- React.js  
-- HTML, CSS, JavaScript  
+
+- React.js
+- HTML, CSS, JavaScript
 
 **Backend**
-- Django  
-- Django REST Framework  
+
+- Django
+- Django REST Framework
 
 **Machine Learning**
-- MediaPipe  
-- ST-GCN  
-- Dynamic Time Warping  
-- Cosine Similarity  
-- Euclidean Distance  
+
+- MediaPipe
+- ST-GCN
+- Dynamic Time Warping
+- Cosine Similarity
+- Euclidean Distance
 
 **LLM**
-- Gemma (via Ollama)  
+
+- Gemma (via Ollama)
 
 **Tools**
-- OpenCV  
-- Firebase  
-- Python  
+
+- OpenCV
+- Firebase
+- Python
 
 ---
 
 ## Setup Instructions
-git clone https://github.com/sambad-K/Realtime_Dance_Guide_System <br>
+
+git clone https://github.com/San2magar/Realtime_Dance_Guide_System<br>
 cd Model_Backend  
 python -m venv venv  
 Windows: venv\Scripts\activate  
 pip install -r requirements.txt  
 python manage.py migrate  
-python manage.py runserver  
+python manage.py runserver
 
 ### Frontend Setup
+
 cd UI_Auth_Routing
 npm install  
-npm run dev 
+npm run dev
 
 ---
 
 ## Applications
 
-- Dance learning platforms  
-- Fitness training systems  
-- Content creation tools  
-- Educational AI systems  
+- Dance learning platforms
+- Fitness training systems
+- Content creation tools
+- Educational AI systems
 
 ---
 
 ## Future Improvements
 
-- Multi-person tracking  
-- Mobile app support  
-- Faster real-time inference  
-- Advanced pose models  
-- Improved LLM personalization  
+- Multi-person tracking
+- Mobile app support
+- Faster real-time inference
+- Advanced pose models
+- Improved LLM personalization
 
 ---
 
 ---
+
 ## Contact
-- Email: sambadkhatiwada939@gmail.com
-- Linkedin:https://www.linkedin.com/in/sambad-khatiwada/
-- Github: https://github.com/sambad-K/
+
+- Email: jhankrisantu@gmail.com
+- Linkedin:https://www.linkedin.com/in/santu-jhankri-magar/
+- Github: https://github.com/San2magar
+
 ---
+
 ## License
 
 Academic project, can be extended for production use.
